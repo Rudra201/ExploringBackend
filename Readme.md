@@ -11,12 +11,12 @@ A beginner backend-learning repository using Node.js, Express, and MongoDB.
 - Multipart upload handling with Multer
 
 ## Run locally
-Install dependencies and configure the environment variables required by the database connection and application before starting the server.
+Install dependencies and configure the environment variables required by the database connection and application.
 
 ```bash
 npm install
 ```
 
-Check the source entry point and package scripts in this repository for the exact start command.
+Check the source entry point and package scripts for the exact start command.
 
 > This is a learning project. Registration and related flows are still under development; do not treat it as a production-ready authentication service.
